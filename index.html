@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnimeVault SPA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>AnimeVault</h1>
+      <p>Search your favorite anime instantly</p>
+    </header>
+
+    <!-- SEARCH -->
+    <form id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search anime..." required>
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- ERROR -->
+    <div id="error" class="error"></div>
+
+    <!-- RESULTS -->
+    <div id="results"></div>
+
+    <!-- FAVORITES -->
+    <section class="favorites">
+      <h2>⭐ Favorites</h2>
+      <ul id="favoritesList"></ul>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
